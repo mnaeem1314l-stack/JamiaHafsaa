@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعہ حفصہ للبنات - پروفیشنل داخلہ فارم</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(4, 120, 87, 0.95), rgba(4, 120, 87, 0.95)), url('https://images.unsplash.com/photo-1585036156171-384164a8c675?auto=format&fit=crop&w=1200&q=80') center/cover;
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .prof-form-container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+            max-width: 1000px;
+            margin: -60px auto 80px;
+            position: relative;
+            z-index: 10;
+            padding: 50px;
+            border-top: 8px solid var(--secondary-color);
+        }
+
+        .form-section-title {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #cbd5e1;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .mode-selection {
+            display: flex;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .mode-option {
+            flex: 1;
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .mode-option.active {
+            border-color: var(--secondary-color);
+            background: #fffbeb;
+            box-shadow: 0 5px 15px rgba(217, 119, 6, 0.2);
+        }
+
+        .mode-option input[type="radio"] {
+            display: none;
+        }
+
+        .mode-option i {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .mode-option h3 {
+            font-size: 1.4rem;
+        }
+
+        .prof-form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        @media(max-width: 768px) {
+            .prof-form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .mode-selection {
+                flex-direction: column;
+            }
+
+            .prof-form-container {
+                padding: 30px 20px;
+                margin-top: -30px;
+            }
+        }
+
+        .form-group label {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #334155;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 1.1rem;
+            font-family: inherit;
+            background: #f8fafc;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: white;
+            box-shadow: 0 0 0 4px rgba(6, 95, 70, 0.1);
+        }
+
+        .required {
+            color: #dc2626;
+        }
+
+        .full-width {
+            grid-column: 1 / -1;
+        }
+    </style>
+</head>
+
+<body style="background-color: #f1f5f9;">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo multi-color">
+            <i class="fas fa-book-quran"></i> جامعہ حفصہ للبنات
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">مرکزی صفحہ</a></li>
+            <li><a href="about.html">ہمارے بارے میں</a></li>
+            <li><a href="courses.html">کورسز کی تفصیل</a></li>
+            <li><a href="admission.html" style="color:var(--secondary-color)">آن لائن داخلہ</a></li>
+        </ul>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1 class="multi-color" style="font-size: 3.5rem;">داخلہ فارم جامعہ حفصہ للبنات</h1>
+        <p style="font-size: 1.4rem; color: var(--secondary-color); margin-top: 15px; font-weight: bold;">(آن کیمپس اور
+            آن لائن کلاسز کی سہولت کے ساتھ)</p>
+    </div>
+
+    <!-- Form Container -->
+    <div class="prof-form-container 3d-card-hover">
+        <form id="admissionForm">
+
+            <!-- Type of Admission -->
+            <h2 class="form-section-title"><i class="fas fa-graduation-cap"></i> داخلے کی قسم منتخب کریں</h2>
+            <div class="mode-selection">
+                <label class="mode-option active" id="lbl-campus">
+                    <input type="radio" name="admission_mode" value="on-campus" checked>
+                    <i class="fas fa-school"></i>
+                    <h3>باقاعدہ جامعہ میں حاضر ہو کر (On-Campus)</h3>
+                </label>
+                <label class="mode-option" id="lbl-online">
+                    <input type="radio" name="admission_mode" value="online">
+                    <i class="fas fa-laptop-house"></i>
+                    <h3>گھر بیٹھے آن لائن کلاسز (Online Classes)</h3>
+                </label>
+            </div>
+
+            <!-- Course Selection -->
+            <h2 class="form-section-title"><i class="fas fa-book"></i> مطلوبہ کورس</h2>
+            <div class="prof-form-grid">
+                <div class="form-group full-width">
+                    <label>آپ کس کورس میں داخلہ لینا چاہتی ہیں؟ <span class="required">*</span></label>
+                    <select id="course" required>
+                        <option value="">-- کورس منتخب کریں --</option>
+                        <option value="nazra">ناظرہ قرآن مع تجوید</option>
+                        <option value="hifz">حفظِ قرآن مجید</option>
+                        <option value="tarjuma">ترجمۃ القرآن (لفظی و بامحاورہ)</option>
+                        <option value="tafseer">تفسیر القرآن و احادیث</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Student Detail -->
+            <h2 class="form-section-title"><i class="fas fa-user"></i> طالبہ کی ذاتی معلومات</h2>
+            <div class="prof-form-grid">
+                <div class="form-group">
+                    <label>طالبہ کا مکمل نام <span class="required">*</span></label>
+                    <input type="text" id="student_name" required placeholder="اردو یا انگلش میں نام لکھیں">
+                </div>
+                <div class="form-group">
+                    <label>عمر (سالوں میں) <span class="required">*</span></label>
+                    <input type="number" id="age" required placeholder="مثال: 15">
+                </div>
+            </div>
+
+            <!-- Guardian Detail -->
+            <h2 class="form-section-title"><i class="fas fa-user-tie"></i> سرپرست کی معلومات</h2>
+            <div class="prof-form-grid">
+                <div class="form-group">
+                    <label>سرپرست (والد یا شوہر) کا نام <span class="required">*</span></label>
+                    <input type="text" id="guardian_name" required placeholder="">
+                </div>
+                <div class="form-group">
+                    <label>سرپرست کا شناختی کارڈ (CNIC) <span class="required">*</span></label>
+                    <input type="text" id="cnic" required placeholder="12345-1234567-1">
+                </div>
+                <div class="form-group">
+                    <label>موبائل نمبر (کالز کے لیے) <span class="required">*</span></label>
+                    <input type="tel" id="mobile" required placeholder="0300-0000000">
+                </div>
+                <div class="form-group">
+                    <label>واٹس ایپ نمبر (آن لائن کلاس کے لیے بھی یہی استعمال ہوگا) <span
+                            class="required">*</span></label>
+                    <input type="tel" id="whatsapp" required placeholder="0300-0000000">
+                </div>
+                <div class="form-group full-width">
+                    <label>مکمل رہائشی پتہ <span class="required">*</span></label>
+                    <input type="text" id="address" required placeholder="مکان نمبر، گلی، علاقہ، شہر">
+                </div>
+            </div>
+
+            <!-- Health & Extras -->
+            <h2 class="form-section-title"><i class="fas fa-notes-medical"></i> دیگر تفصیلی معلومات</h2>
+            <div class="prof-form-grid">
+                <div class="form-group full-width">
+                    <label>طالبہ کی صحت سے متعلق معلومات / ہسٹری (اگر کوئی بیماری ہو تو لازمی بتائیں)</label>
+                    <textarea id="health_info" rows="3"
+                        placeholder="کوئی بیماری، الرجی، یا ادویات کی تفصیل اگر ہو تو یہاں لکھیں۔۔۔ بصورتِ دیگر خالی چھوڑ دیں۔"></textarea>
+                </div>
+                <div class="form-group full-width">
+                    <label>خصوصی نوٹس / سابقہ دینی تعلیم کا ریکارڈ</label>
+                    <textarea id="special_notes" rows="3"
+                        placeholder="کوئی اور خاص ہدایات، یا طالبہ نے اس سے پہلے کتنا قرآن مجید پڑھا ہوا ہے۔۔۔"></textarea>
+                </div>
+            </div>
+
+            <div class="form-actions" style="margin-top: 40px;">
+                <button type="submit" class="btn submit-btn"
+                    style="width: 100%; border-radius: 12px; font-size: 1.6rem; justify-content: center; padding: 20px;">
+                    <i class="fas fa-check-circle"></i> داخلہ کی درخواست جمع کروائیں
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-bottom">
+            <p>&copy; 2026 جامعہ حفصہ للبنات۔ جملہ حقوق محفوظ ہیں۔</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+    <script>
+        // Form specific logic for radio buttons styling
+        document.querySelectorAll('.mode-option').forEach(option => {
+            option.addEventListener('click', function () {
+                document.querySelectorAll('.mode-option').forEach(opt => opt.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+</body>
+
+</html>

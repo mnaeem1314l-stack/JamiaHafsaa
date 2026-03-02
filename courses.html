@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعہ حفصہ للبنات - کورسز کی تفصیل</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(6, 95, 70, 0.9), rgba(6, 95, 70, 0.9)), url('https://images.unsplash.com/photo-1584288415510-cd3801ea313e?auto=format&fit=crop&w=1200&q=80') center/cover;
+            padding: 80px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .course-detail-card {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            border-right: 8px solid var(--secondary-color);
+        }
+
+        @media(max-width: 768px) {
+            .course-detail-card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        .course-icon {
+            font-size: 5rem;
+            color: var(--primary-color);
+            background: #f0fdf4;
+            padding: 30px;
+            border-radius: 50%;
+        }
+
+        .course-info h2 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+        }
+
+        .course-info p {
+            font-size: 1.2rem;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .course-info .duration {
+            font-weight: bold;
+            color: var(--primary-color);
+            background: #e0f2fe;
+            display: inline-block;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin-top: 15px;
+        }
+
+        .online-badge {
+            background: #e91e63;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 1rem;
+            font-weight: bold;
+            margin-right: 15px;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo multi-color">
+            <i class="fas fa-book-quran"></i> جامعہ حفصہ للبنات
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">مرکزی صفحہ</a></li>
+            <li><a href="about.html">ہمارے بارے میں</a></li>
+            <li><a href="courses.html" style="color:var(--secondary-color)">کورسز کی تفصیل</a></li>
+            <li><a href="admission.html">آن لائن داخلہ</a></li>
+            <li><a href="index.html#contact">رابطہ</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header animate-on-scroll">
+        <h1 class="multi-color" style="font-size: 3.5rem;">تفصیلِ نصاب و کورسز</h1>
+        <p style="font-size: 1.5rem; color: var(--secondary-color); margin-top: 10px;">جامعہ میں پڑھائے جانے والے مضامین
+            اور ان کی تفصیلات</p>
+    </div>
+
+    <!-- Courses List -->
+    <section class="container" style="padding-top: 50px;">
+
+        <!-- Course 1 -->
+        <div class="course-detail-card 3d-card-hover animate-on-scroll">
+            <div class="course-icon">
+                <i class="fas fa-book-open"></i>
+            </div>
+            <div class="course-info">
+                <h2 class="multi-color">کورس: ناظرہ قرآن مع تجوید</h2>
+                <p>اس کورس میں طالبات کو قرآن مجید کے مخارج، صفات اور تجوید کے تمام بنیادی قواعد سکھائے جاتے ہیں۔ کوشش
+                    کی جاتی ہے کہ بچیاں لحن جلی اور لحن خفی کی غلطیوں سے پاک تلاوت کرنا سیکھ جائیں۔</p>
+                <div class="duration"><i class="fas fa-clock"></i> دورانیہ: طالبہ کی استعداد کے مطابق</div>
+                <div class="online-badge"><i class="fas fa-wifi"></i> آن لائن کلاس دستیاب ہے</div>
+            </div>
+        </div>
+
+        <!-- Course 2 -->
+        <div class="course-detail-card 3d-card-hover animate-on-scroll">
+            <div class="course-icon">
+                <i class="fas fa-quran"></i>
+            </div>
+            <div class="course-info">
+                <h2 class="multi-color">کورس: حفظِ قرآن مجید</h2>
+                <p>قرآن پاک کو سینے میں محفوظ کرنے کی سعادت حاصل کرنے کے لیے باقاعدہ حفظ کی کلاسز۔ اس میں نیا سبق، سبقی
+                    اور منزل کی باقاعدہ روزانہ سماعت کی جاتی ہے تاکہ حفظ پختہ ہو سکے۔</p>
+                <div class="duration"><i class="fas fa-clock"></i> دورانیہ: 2 سے 3 سال (تقریباً)</div>
+                <div class="online-badge"><i class="fas fa-wifi"></i> آن لائن کلاس دستیاب ہے</div>
+            </div>
+        </div>
+
+        <!-- Course 3 -->
+        <div class="course-detail-card 3d-card-hover animate-on-scroll">
+            <div class="course-icon">
+                <i class="fas fa-language"></i>
+            </div>
+            <div class="course-info">
+                <h2 class="multi-color">کورس: ترجمۃ القرآن (لفظی و بامحاورہ)</h2>
+                <p>قرآن پاک کا پیغام سمجھنے کے لیے ہر لفظ کا معنی اور پھر آیت کا مکمل با محاورہ ترجمہ سکھایا جاتا ہے۔
+                    عربی گرائمر (صرف و نحو) کی بنیادی تعلیم بھی اس کا حصہ ہے۔</p>
+                <div class="duration"><i class="fas fa-clock"></i> دورانیہ: 1 سال</div>
+                <div class="online-badge"><i class="fas fa-wifi"></i> آن لائن کلاس دستیاب ہے</div>
+            </div>
+        </div>
+
+        <!-- Course 4 -->
+        <div class="course-detail-card 3d-card-hover animate-on-scroll">
+            <div class="course-icon">
+                <i class="fas fa-mosque"></i>
+            </div>
+            <div class="course-info">
+                <h2 class="multi-color">کورس: تفسیر القرآن و احادیث</h2>
+                <p>قرآنی آیات کا شانِ نزول، ان کے گہرے معانی، فقہی مسائل اور روزمرہ زندگی میں ان کے اطلاق اور احادیث
+                    مبارکہ کی روشنی میں گہری تفاسیر کا مطالعہ۔</p>
+                <div class="duration"><i class="fas fa-clock"></i> دورانیہ: 2 سال</div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3 class="multi-color">جامعہ حفصہ للبنات</h3>
+                <p>قرآن و سنت کی روشنی میں طالبات کی دینی و اخلاقی تربیت کا عظیم مرکز۔</p>
+            </div>
+            <div class="footer-contact">
+                <h3 class="multi-color">رابطہ معلومات</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 13/14-L، کسووال، تحصیل چیچہ وطنی، ضلع ساہیوال</p>
+                <p><i class="fas fa-phone-alt"></i> 0300-7950610</p>
+                <p><i class="fas fa-envelope"></i> mnaeem1314l@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 جامعہ حفصہ للبنات۔ جملہ حقوق محفوظ ہیں۔</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
